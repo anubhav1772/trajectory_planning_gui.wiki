@@ -1,2 +1,2 @@
-1. Home
-2. [Screenshots](wiki/Screenshots)
+* [Home](wiki/Home)
+* [Screenshots](wiki/Screenshots)
