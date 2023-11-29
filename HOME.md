@@ -1,1 +1,1 @@
-Welcome to the trajectory_planning_gui wiki!
+Qt based robot controller GUI for motion planning of a 6 DOF robotic arm.
