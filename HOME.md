@@ -20,3 +20,10 @@
     <td><img src="https://drive.google.com/uc?export=view&id=12BzZwdA9T4ezbAOMOyXwpJJRRZnvmFvk" height="60%" width="100%"/></td>   
   </tr>
   <tr>
+    <td>Center: Robot Settings</td>
+  </tr>
+  <tr>
+    <td><img src="https://drive.google.com/uc?export=view&id=1XFP7b1iYnJGzYLucqS__gaoFo9Nou7he" height="60%" width="100%"/></td>
+  </tr>
+  </table>
+   
