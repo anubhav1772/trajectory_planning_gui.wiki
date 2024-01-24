@@ -4,26 +4,26 @@
 
 <table>
   <tr>
-    <td>Center: Realtime Jogging, Extreme Lower Right: Move Joint</td>
-    <td>Center: Teaching via waypoints, Extreme Lower Right: Cartesian Plan</td>
+    <td><b>Center</b>: Realtime Jogging, <b>Extreme Lower Right</b>: Move Joint(s)</td>
+    <td><b>Center</b>: Teaching via waypoints, <b>Extreme Lower Right</b>: Cartesian Plan</td>
   </tr>
   <tr>
-    <td><img src="https://drive.google.com/uc?export=view&id=1d60skT17QEl34xRJ_9840EHLFXqMMtX7" height="60%" width="100%"/></td>
-    <td><img src="https://drive.google.com/uc?export=view&id=12rhD-syEq1PKM2UKrKazTbmGpR_ZX1le" height="60%" width="100%"/></td>
+    <td><img src="https://drive.google.com/uc?export=view&id=1wBaCoDL9JphDACcbBN1Gp8_vUSZuItGm" height="60%" width="100%"/></td>
+    <td><img src="https://drive.google.com/uc?export=view&id=1CEqBxM5okg3c3He09Z0bDyC4-k8x3Vbl" height="60%" width="100%"/></td>
   </tr>
   <tr>
-    <td>Center: Robot Visualization</td>
-    <td>Extreme Lower Right: Move TCP</td>
+    <td><b>Center</b>: Robot Visualization, <b>Extreme Lower Right</b>: Joint Space Plan via Waypoints</td>
+    <td><b>Center</b>: Data Visualization, <b>Extreme Lower Right</b>: Move TCP</td>
   </tr>
   <tr>
-    <td><img src="https://drive.google.com/uc?export=view&id=1TgcAxEg8TWBhtiz0uC2IdNvV18Cx3BMj" height="60%" width="100%"/></td>
-    <td><img src="https://drive.google.com/uc?export=view&id=12BzZwdA9T4ezbAOMOyXwpJJRRZnvmFvk" height="60%" width="100%"/></td>   
+    <td><img src="https://drive.google.com/uc?export=view&id=1Y1kZKz0lzGjyMtfxs52Yw0MLbJfjsUKL" height="60%" width="100%"/></td>
+    <td><img src="https://drive.google.com/uc?export=view&id=1QDWT5Ba0zdYyn_KIH05GnyXBotnmwfVt" height="60%" width="100%"/></td>   
   </tr>
   <tr>
-    <td>Center: Robot Settings</td>
+    <td><b>Center</b>: Robot Settings</td>
   </tr>
   <tr>
-    <td><img src="https://drive.google.com/uc?export=view&id=1XFP7b1iYnJGzYLucqS__gaoFo9Nou7he" height="60%" width="100%"/></td>
+    <td><img src="https://drive.google.com/uc?export=view&id=1nbNnRa_tQPwPcFk0TFHLAyYm-YxGfJ47" height="60%" width="100%"/></td>
   </tr>
   </table>
    
