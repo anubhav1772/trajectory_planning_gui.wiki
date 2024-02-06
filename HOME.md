@@ -21,17 +21,19 @@
   </tr>
   <tr>
     <td><b>Center</b>: Data Visualization</td>
-    <td><b>Center</b>: Teach Section (disabled), <b>Extreme Lower Right</b>: Move Joints</td>
-  </tr>
-  <tr>
-    <td><img src="https://drive.google.com/uc?export=view&id=1COdEj-BRz7-cyNFzVMoWU1jFHb86KZFp" height="60%" width="100%"/></td>
-    <td><img src="https://drive.google.com/uc?export=view&id=1iIB9KkRi9xbrnWYr5FCb9OKJBeKdkXU5" height="60%" width="100%"/></td>
-  </tr>
-  <tr>
     <td><b>Center</b>: Robot Settings</td>
   </tr>
   <tr>
+    <td><img src="https://drive.google.com/uc?export=view&id=1COdEj-BRz7-cyNFzVMoWU1jFHb86KZFp" height="60%" width="100%"/></td>
     <td><img src="https://drive.google.com/uc?export=view&id=1s-uZ_CrC6UXcNhaeH_9USdfhE7A8YSxs" height="60%" width="100%"/></td>
+  </tr>
+  <tr>
+    <td><b>Center</b>: Teach Section (disabled), <b>Extreme Lower Right</b>: Move Joints</td>
+    <td><b>Center</b>: Teach Section (enabled) - Straight Path Geometry </td>
+  </tr>
+  <tr>
+    <td><img src="https://drive.google.com/uc?export=view&id=1iIB9KkRi9xbrnWYr5FCb9OKJBeKdkXU5" height="60%" width="100%"/></td>
+    <td><img src="https://drive.google.com/uc?export=view&id=1V5SblNzGzcXKXMoIeeAb_slBr_lnQ4Qi" height="60%" width="100%"/></td>
   </tr>
   </table>
    
