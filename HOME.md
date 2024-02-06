@@ -21,7 +21,7 @@
   </tr>
   <tr>
     <td><b>Center</b>: Data Visualization</td>
-    <td><b>Center</b>: Teach Section, <b>Extreme Lower Right</b>: Move Joints</td>
+    <td><b>Center</b>: Teach Section (disabled), <b>Extreme Lower Right</b>: Move Joints</td>
   </tr>
   <tr>
     <td><img src="https://drive.google.com/uc?export=view&id=1COdEj-BRz7-cyNFzVMoWU1jFHb86KZFp" height="60%" width="100%"/></td>
